@@ -1,0 +1,15 @@
+Website = "https://github.com/briskt"
+
+[Details]
+Icon = "icon.png"
+Name = "MFA Admin"
+ID = "com.example.mfa-admin"
+Version = "0.1.0"
+Build = 1
+
+[LinuxAndBSD]
+GenericName = "MFA Admin"
+Categories = ["Network", "Security"]
+Comment = "Administration of SIL Global MFA API"
+Keywords = ["admin", "mfa"]
+ExecParams = ""
